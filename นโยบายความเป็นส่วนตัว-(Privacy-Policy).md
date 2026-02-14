@@ -1,4 +1,4 @@
-นโยบายความเป็นส่วนตัว (Privacy Policy)
+# นโยบายความเป็นส่วนตัว (Privacy Policy)
 
 แอปพลิเคชัน Pexa
 
@@ -142,7 +142,9 @@ Pexa ขอสงวนสิทธิ์ในการระงับหรื
 เงื่อนไขนี้อยู่ภายใต้กฎหมายของประเทศไทย
 
 
-Privacy Policy
+
+
+# Privacy Policy
 
 Pexa Application
 
